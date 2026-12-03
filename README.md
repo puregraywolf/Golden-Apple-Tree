@@ -4,6 +4,11 @@ A fabric minecraft mod for 26.3 that adds a small and large tree that has a chan
 
 The tree doesn't spawn naturally. You need to craft the tree using an oak sapling in the center and 8 gold blocks surrounding it.
 
+Other recipes. 
+Golden Oak Log -> 4 Pale Oak Logs
+Golden Oak Leaves -> 4 Pale Oak Leaves
+Golden Oak Sapling - > 4 Pale Oak Sapling
+
 You can plant the tree normally like any other oak tree. 1 sapling makes a small tree. 4 sapling in a 2x2 square creates the large tree.
 
 The sapling, log, and leaves all emit light level 15.
