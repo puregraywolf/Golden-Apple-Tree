@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Golden apple tree/Block Loot Tables
+ff0a49229e3b1a0cbd324368507ed1c2ca606f2c data/golden-apple-tree/loot_table/blocks/golden_oak_leaves.json
+b6dc47c568984495f900cdc8c889b15e6baeac0b data/golden-apple-tree/loot_table/blocks/golden_oak_log.json
+7ea5146062c9dc39857e863112c986f99189b861 data/golden-apple-tree/loot_table/blocks/golden_oak_sapling.json

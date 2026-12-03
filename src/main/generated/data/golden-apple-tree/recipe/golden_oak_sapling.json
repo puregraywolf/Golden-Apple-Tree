@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "sapling",
+  "key": {
+    "g": "minecraft:gold_block",
+    "s": "minecraft:oak_sapling"
+  },
+  "pattern": [
+    "ggg",
+    "gsg",
+    "ggg"
+  ],
+  "result": {
+    "id": "golden-apple-tree:golden_oak_sapling"
+  }
+}

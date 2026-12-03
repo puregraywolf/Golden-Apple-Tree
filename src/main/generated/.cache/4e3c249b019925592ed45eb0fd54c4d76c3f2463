@@ -1,0 +1,10 @@
+// 26.3	-999999999-01-01T00:00:00	Golden apple tree/GoldenAppleTreeModelProvider
+0b73d7efc0776f700f6ab6899d70681557798072 assets/golden-apple-tree/blockstates/golden_oak_leaves.json
+2e7f86a366cfc635735716abec00ed74a14b28fb assets/golden-apple-tree/blockstates/golden_oak_log.json
+536451a0532ffca3668b9e44a954c0b857435307 assets/golden-apple-tree/blockstates/golden_oak_sapling.json
+96f79d988ea8b4889437df673d836817532642ce assets/golden-apple-tree/items/golden_oak_leaves.json
+397b78e5ecf8642a3ed69a946f6177034e03423a assets/golden-apple-tree/items/golden_oak_log.json
+2e194bc58ad2d4a7fdeb5cd46af67c24ffe8f903 assets/golden-apple-tree/items/golden_oak_sapling.json
+e2e4e7ff7debc9127ffd07b93b4536252a5b7a30 assets/golden-apple-tree/models/block/golden_oak_leaves.json
+2d8bfea1185b61ea5ceb57f2bf56f4a91bbc2b9e assets/golden-apple-tree/models/block/golden_oak_log.json
+28aea6e3c10a48e25390770f127d5678d7f60b8c assets/golden-apple-tree/models/block/golden_oak_sapling.json
