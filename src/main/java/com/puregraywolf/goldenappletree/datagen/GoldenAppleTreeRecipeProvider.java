@@ -49,6 +49,25 @@ public class GoldenAppleTreeRecipeProvider extends FabricRecipeProvider {
             // Create an advancement that gives you the recipe
             .unlockedBy(getHasName(ModBlocks.GOLDEN_OAK_LOG), has(ModBlocks.GOLDEN_OAK_LOG))
             .save(output);
+
+        shapeless(RecipeCategory.BUILDING_BLOCKS, Blocks.PALE_OAK_LEAVES, 4) // You can also specify an int to produce
+                                                                             // more
+            // than one
+            .requires(ModBlocks.GOLDEN_OAK_LEAVES) // You can also specify an int to require more than one, or a tag to
+            // accept multiple things
+            // Create an advancement that gives you the recipe
+            .unlockedBy(getHasName(ModBlocks.GOLDEN_OAK_LEAVES), has(ModBlocks.GOLDEN_OAK_LEAVES))
+            .save(output);
+
+        shapeless(RecipeCategory.BUILDING_BLOCKS, Blocks.PALE_OAK_SAPLING, 4) // You can also specify an int to produce
+                                                                              // more
+            // than one
+            .requires(ModBlocks.GOLDEN_OAK_SAPLING) // You can also specify an int to require more than one, or a tag to
+            // accept multiple things
+            // Create an advancement that gives you the recipe
+            .unlockedBy(getHasName(ModBlocks.GOLDEN_OAK_SAPLING), has(ModBlocks.GOLDEN_OAK_SAPLING))
+            .save(output);
+
       }
     };
   }

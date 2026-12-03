@@ -1,5 +1,9 @@
 // 26.3	-999999999-01-01T00:00:00	Golden apple tree/GoldenAppleTreeRecipeProvider
+76184563272ffb33f7f31a5126d68a716c5632c9 data/golden-apple-tree/advancement/recipes/building_blocks/pale_oak_leaves.json
 a23163f46461a049cdbb65ce41cd05531fdb934b data/golden-apple-tree/advancement/recipes/building_blocks/pale_oak_log.json
+95b4ef5e84737929cc02f1cfd4a7008b6573e7bd data/golden-apple-tree/advancement/recipes/building_blocks/pale_oak_sapling.json
 60fe1228f255aa86815bb196065327c31b1a3b66 data/golden-apple-tree/advancement/recipes/misc/golden_oak_sapling.json
 7af352419eb5375d5eb72592066ba58247b59181 data/golden-apple-tree/recipe/golden_oak_sapling.json
+1eaa17d852af9d39cb6ca48e334a65042dc2e5b6 data/golden-apple-tree/recipe/pale_oak_leaves.json
 50e106e4dde3308b722165e2692c5f6bcd262056 data/golden-apple-tree/recipe/pale_oak_log.json
+334732653881d30b50b156330a938677318debd1 data/golden-apple-tree/recipe/pale_oak_sapling.json

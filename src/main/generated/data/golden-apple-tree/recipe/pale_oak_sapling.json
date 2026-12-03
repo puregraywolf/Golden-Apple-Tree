@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "golden-apple-tree:golden_oak_sapling"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:pale_oak_sapling"
+  }
+}

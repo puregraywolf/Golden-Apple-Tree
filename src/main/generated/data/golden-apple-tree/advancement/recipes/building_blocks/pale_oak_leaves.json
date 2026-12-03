@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_golden_oak_leaves": {
+      "conditions": {
+        "items": [
+          {
+            "items": "golden-apple-tree:golden_oak_leaves"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "golden-apple-tree:pale_oak_leaves"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_golden_oak_leaves"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "golden-apple-tree:pale_oak_leaves"
+    ]
+  }
+}
