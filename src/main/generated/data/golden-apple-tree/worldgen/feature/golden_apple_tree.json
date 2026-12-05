@@ -9,7 +9,12 @@
     "radius": 2
   },
   "foliage_provider": {
-    "id": "golden-apple-tree:golden_oak_leaves"
+    "id": "golden-apple-tree:golden_oak_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
   },
   "ignore_vines": false,
   "minimum_size": {
