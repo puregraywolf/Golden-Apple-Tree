@@ -3,7 +3,7 @@
 	"id": "golden-apple-tree",
 	"version": "${version}",
 	"name": "Golden apple tree",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Adds a minecraft oak style tree with a small and big version that has a chance to drop golden and enchanted golden apples.",
 	"authors": [
 		"Me!"
 	],
@@ -27,7 +27,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

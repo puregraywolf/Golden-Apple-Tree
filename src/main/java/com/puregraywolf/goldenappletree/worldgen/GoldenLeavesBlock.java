@@ -1,33 +1,30 @@
 package com.puregraywolf.goldenappletree.worldgen;
 
+import com.puregraywolf.goldenappletree.block.ModBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.util.RandomSource;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.BlockTags;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
-import com.puregraywolf.goldenappletree.block.ModBlocks;
-
 import java.util.HashSet;
 import java.util.LinkedList;
+import java.util.Optional;
 import java.util.Queue;
 import java.util.Set;
 
 public class GoldenLeavesBlock extends LeavesBlock {
 
   public GoldenLeavesBlock(BlockBehaviour.Properties properties) {
-    super(AmbientLeavesBlockSoundPlayer.of(
-        BuiltInRegistries.SOUND_EVENT.get(SoundEvents.LEAF_LITTER_STEP.location()).orElseThrow(),
-        BlockTags.LEAVES), properties);
+    super(Optional.of(AmbientLeavesBlockSoundPlayer.of(
+        SoundEvents.LEAF_LITTER.stepSound().get(),
+        BlockTags.LEAVES)), properties);
   }
 
   @Override

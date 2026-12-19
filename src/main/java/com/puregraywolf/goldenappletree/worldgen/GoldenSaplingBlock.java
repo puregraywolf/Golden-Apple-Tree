@@ -11,7 +11,6 @@ public class GoldenSaplingBlock extends SaplingBlock {
   }
 
   private static final TreeGrower GOLDEN_TREE_GROWER = new TreeGrower(
-      "goldenAppleTree",
       WeightedList.of(GoldenAppleTreeFeatures.GOLDEN_APPLE_TREE_FEATURE_KEY),
       WeightedList.of(GoldenAppleTreeFeatures.ELDEN_GOLDEN_APPLE_TREE_FEATURE_KEY),
       WeightedList.of(),
